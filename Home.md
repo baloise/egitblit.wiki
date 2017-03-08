@@ -18,4 +18,3 @@ t.b.d.
 ## Problem: My eGit "default repository folder", specified at egit preference page is ignored. Instead, my project is check out in my personal home directory
 ** Solution:**
 * It seems, that eGit sometimes (?) ignores its own eclipse preference setting. Instead they use the value which jgit returns. Just define a HOME variable on your machine which points to your git home directory.
-* 
